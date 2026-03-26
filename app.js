@@ -1,5 +1,5 @@
 // *** ATENÇÃO: NÃO ESQUEÇA DE ALTERAR O ENDEREÇO ABAIXO!!!! ****
-const API_BASE = "catalogo-api-production-7d39.up.railway.app"
+const API_BASE = "https://catalogo-api-production-7d39.up.railway.app"
 
 const listaEl = document.getElementById("lista")
 const statusEl = document.getElementById("status")
